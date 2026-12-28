@@ -62,6 +62,10 @@ document.addEventListener('keydown',e=>{
  const target={ArrowRight:active+1,ArrowDown:active+1,ArrowLeft:active-1,ArrowUp:active-1,Home:0,End:8}[e.key]
  if(target!==undefined){e.preventDefault();go(target)}
 })
+video.addEventListener('error',()=>{
+ video.classList.remove('ready')
+ if(!motion.matches && video.src.endsWith('earth.webm'))video.src='./Camera_pushes_toward_Earth_bade96d4.mp4'
+})
 function scrub(){
  if(motion.matches||video.error){video.classList.remove('ready');return}
  if(video.readyState<2||video.seeking)return
@@ -98,7 +102,7 @@ function draw(){
  s.style.transform=opacity&&!reduced?'scale('+(1+.19*(p-i))+')':'none'
  })
  section.style.opacity=reduced?1:1-.18*Math.pow(1-Math.abs(fraction-.5)*2,3)
- if(!reduced&&!video.src)video.src='./Camera_pushes_toward_Earth_bade96d4.mp4'
+ if(!reduced&&!video.src)video.src=video.canPlayType?.('video/webm; codecs="vp9"')?'./earth.webm':'./Camera_pushes_toward_Earth_bade96d4.mp4'
  scrub()
 }
 function layout(){

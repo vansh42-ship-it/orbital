@@ -15,7 +15,7 @@ Travel from the Sun to Neptune. Scroll slowly at Earth to move through four seco
 
 Vanilla JavaScript maps scroll position to nine scenes. The Earth segment maps two viewport heights to video time. A pending seek finishes before the next one starts. The Earth still remains visible while the video loads. CSS handles responsive framing, and Canvas draws the star field.
 
-Converting the nine Flow stills from PNG to WebP reduced the total media size from 58.7 MB to 5.1 MB, including the unchanged MP4. The imagery is illustrative and distances are not to scale.
+Converting the nine Flow stills from PNG to WebP reduced the media loaded per visit from 58.7 MB to approximately 3.6 MB with VP9 WebM or 5.1 MB with the original MP4. The WebM version uses a keyframe every eight frames for short seeks. The imagery is illustrative and distances are not to scale.
 
 ## Run locally
 
