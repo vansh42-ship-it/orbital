@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbital — A Solar System Journey</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<main>
+<div id="sky" aria-hidden="true"></div>
+<canvas aria-hidden="true"></canvas>
+<header>
+<div class="logo"><svg width="45" height="40" viewBox="0 0 48 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="24" cy="20" r="14"/><ellipse cx="24" cy="20" rx="24" ry="6" transform="rotate(-32 24 20)"/><circle cx="39" cy="8" r="3" fill="currentColor"/></svg>ORBITAL</div>
+<button id="guide" aria-label="Journey controls" aria-haspopup="dialog"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 10v7m0-11v2"/></svg><span>Guide</span></button>
+</header>
+<section aria-live="polite" aria-atomic="true">
+<div class="tag"><span id="number"></span><i></i><span id="type"></span></div>
+<h1></h1><p id="summary"></p>
+<button id="facts" aria-haspopup="dialog">Explore facts <span aria-hidden="true">+</span></button>
+</section>
+<div id="hint"><svg width="16" height="23" viewBox="0 0 16 23" fill="none" stroke="currentColor" aria-hidden="true"><rect x="1" y="1" width="14" height="21" rx="7"/><path d="M8 5v5" stroke-width="2"/></svg><span></span></div>
+<nav aria-label="Solar system">
+<button id="prev" aria-label="Previous destination">←</button>
+<div id="route"></div>
+<button id="next" aria-label="Next destination">→</button>
+</nav>
+</main>
+<dialog aria-labelledby="title"><button id="close" aria-label="Close" autofocus>×</button><div class="tag" id="category"></div><h2 id="title"></h2><div id="details"></div></dialog>
+<script src="journey.js"></script>
+</body></html>
